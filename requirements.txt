@@ -1,0 +1,16 @@
+# QueueStorm Investigator - Python Dependencies
+# Minimal, lightweight dependencies for reliability and speed
+
+# Web framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+
+# Data validation (required for strict schema compliance)
+pydantic==2.6.0
+
+# Testing (not needed in production image, but included for completeness)
+pytest==8.0.0
+requests==2.31.0
+
+# HTTP client for external LLM calls (optional, only if USE_LLM=True)
+# httpx==0.26.0
