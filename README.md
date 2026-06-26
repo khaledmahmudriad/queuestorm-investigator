@@ -449,13 +449,8 @@ queuestorm-investigator/
 
 ## Team Information
 
-**Team**: [Your Team Name]
+**Team**: K.I.A
 **Hackathon**: bKash presents SUST CSE Carnival 2026 - Codex Community Hackathon
 **Round**: Online Preliminary
-**Repository**: [GitHub Repository URL]
+**Repository**: https://github.com/khaledmahmudriad/queuestorm-investigator.git
 
----
-
-## License
-
-This project was built for the SUST CSE Carnival 2026 Hackathon.
